@@ -1,0 +1,51 @@
+#--NODE--
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+
+#--BUILD OUTPUT--
+dist/
+dist-ssr/
+build/
+.out/
+.next/
+.vercel/
+.cache/
+public/build/
+
+
+# --- ENVIRONMENT FILES ---
+.env
+
+
+# --- EDITOR DIRECTORIES ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- TYPESCRIPT ---
+*.tsbuildinfo
+
+
+#--LOG FILES-_-
+*.log
+
+# --- FRONTEND SPECIFIC ---
+frontend/node_modules/
+frontend/dist/
+
+# --- BACKEND SPECIFIC ---
+backend/node_modules/
+backend/dist/
+
+
+
+
+
+
+
+
