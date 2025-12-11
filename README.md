@@ -1,28 +1,34 @@
-# 🍃 Aprovecho -  Fresh Food Rescue Platform 
+# 🍃 Aprovecho — Fresh Food Rescue Platform
 
-Aprovecho us a full-stack application that connects people who have surplus food with users looking to save money and reduce environmental impact.  
+Aprovecho is a full-stack application that connects people who have surplus food with users looking to save money and reduce environmental impact.  
 The platform encourages food donations, minimizes waste, and tracks positive ecological contributions.
 
---- 
+---
 
 ## 🚀 Tech Stack
 
-### **Frontend**
+### Frontend (Current)
 - React + TypeScript
 - Vite
 - React Router
-- Custom Hooks
-- Form validation (React Hook Form / Zod)
-- TailwindCSS (UI fully rebuilt manually)
+- TailwindCSS (UI in progress)
 
-### **Backend**
+### Frontend (Planned)
+- React Hook Form
+- Zod
+- Context API or Redux Toolkit
+
+
+### Backend (Current)
 - Node.js
 - Express
 - TypeScript
+
+### Backend (Planned)
 - PostgreSQL
+- TypeORM / Prisma
 - JWT Authentication
-- Bcrypt
-- TypeORM (or Prisma depending on final setup)
+- Bcrypt Password Hashing
 
 ---
 
@@ -38,3 +44,58 @@ However, the entire interface was **rebuilt from scratch by me**, using:
 No code or assets were copied — the implementation is fully original.
 
 ---
+
+## 🛠️ Running the Project
+
+### **1) Clone the repository**
+
+```bash
+git clone https://github.com/ThalizFajardo/aprovechoApp.git
+cd aprovechoApp
+```
+▶️ Run Frontend
+```bash
+cd aprovechoft
+npm install
+npm run dev
+```
+Default URL:
+```bash
+http://localhost:5173
+```
+
+
+▶️ Run Backend
+```bash
+cd aprovechobk
+npm install
+npm run dev
+```
+Default URL:
+```bash
+http://localhost:3000
+
+```
+## 📌 Project Status
+
+This project is currently in active development.  
+Some technologies listed above are part of the ongoing implementation roadmap.
+
+## 🤝 Contributing
+
+Suggestions and contributions are welcome 🤘
+
+
+---
+
+## 📄 License
+
+MIT License.
+
+---
+
+## 👩‍💻 Author
+
+**Thaliz Fajardo**  
+Frontend Developer · Fullstack in progress  
+Cuban developer based in Mexico
